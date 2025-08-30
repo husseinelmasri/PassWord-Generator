@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <title>Pass Generator App</title>
+</head>
+
+<body>
+
+  <section class="section">
+    <h1 class="main__header">Generate a <span>random password</span></h1>
+    <p class="main__paragraph">Never use an insecure password again.</p>
+    <div class="options">
+      <label><input type="checkbox" id="length7"> 7 characters</label>
+      <label><input type="checkbox" id="allCaps"> All caps</label>
+
+    </div>
+    <button class="btn" onclick="showPass()">Generate Password</button>
+    <div class="generated">
+      <p id="passOne"></p>
+      <p id="passTwo"></p>
+    </div>
+
+
+
+  </section>
+  <script src="script.js"></script>
+</body>
+
+</html>

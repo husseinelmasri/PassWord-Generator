@@ -1,0 +1,73 @@
+
+@import url('https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400..800&display=swap');
+:root{
+  --color-primary:#F2EDD1;
+  --color-secondary:#F9CB99;
+  --color-extra:#689B8A;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  background: var(--color-primary);   
+  font-family: "TASA Orbiter", sans-serif;
+}
+
+.section {
+  text-align: center;
+  background: var(--color-secondary); 
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.generated {
+display: flex;
+  gap: 1rem; 
+  justify-content: center; 
+}
+
+#passOne,#passTwo {
+  background: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  width:80%;
+}
+
+.btn{
+  padding:20px;
+  border-radius: 20px;
+  border:2px solid #fff;
+  background-color: var(--color-extra);
+  color:#fff;
+  font-size: 20px;
+  font-weight: bold;
+}
+.btn:hover{
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+
+.options {
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: row;   
+  justify-content: center;
+  gap: 2rem;             
+  font-size: 20px;       
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;          
+  cursor: pointer;
+}
+
+.options input[type="checkbox"] {
+  transform: scale(1.6);  
+  accent-color: var(--color-extra); 
+  cursor: pointer;
+}
